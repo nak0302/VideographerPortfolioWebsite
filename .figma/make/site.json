@@ -1,0 +1,10 @@
+{
+  "description": "Explore a videographer’s portfolio of featured projects and creative work, with sample projects available when portfolio data is unavailable.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
